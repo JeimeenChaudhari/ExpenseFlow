@@ -1,0 +1,157 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Light Theme - Modern White, Cyan, Light Purple */
+    --background: 0 0% 100%;
+    --foreground: 240 10% 9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 9%;
+
+    --primary: 191 91% 36%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 45%;
+
+    --accent: 262 80% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 191 91% 36%;
+
+    /* Enhanced color palette */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --info: 191 91% 36%;
+    --info-foreground: 0 0% 100%;
+    --purple: 262 80% 50%;
+    --purple-foreground: 0 0% 100%;
+    --pink: 320 70% 60%;
+    --pink-foreground: 0 0% 100%;
+    --cyan: 191 91% 36%;
+    --cyan-foreground: 0 0% 100%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(191 91% 36%), hsl(262 80% 50%));
+    --gradient-purple: linear-gradient(135deg, hsl(262 80% 50%), hsl(320 70% 60%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(240 4.8% 97%));
+    --gradient-background: linear-gradient(135deg, hsl(0 0% 100%), hsl(240 20% 98%));
+    
+    /* Shadows */
+    --shadow-card: 0 4px 24px hsl(240 30% 4% / 0.08);
+    --shadow-primary: 0 8px 32px hsl(191 91% 36% / 0.25);
+    --shadow-glow: 0 0 32px hsl(191 91% 36% / 0.15);
+    
+    /* Transitions */
+    --transition-all: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: all 0.2s ease-in-out;
+
+    --radius: 0.75rem;
+
+    /* Sidebar colors for light theme */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 240 10% 9%;
+    --sidebar-primary: 191 91% 36%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 240 5.9% 90%;
+    --sidebar-ring: 191 91% 36%;
+  }
+
+  .dark {
+    /* Dark Theme */
+    --background: 240 10% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 240 8% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 240 8% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 191 91% 50%;
+    --primary-foreground: 240 10% 8%;
+
+    --secondary: 240 6% 15%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 240 6% 15%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 262 80% 60%;
+    --accent-foreground: 240 10% 8%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 240 6% 18%;
+    --input: 240 6% 18%;
+    --ring: 191 91% 50%;
+
+    /* Enhanced color palette for dark */
+    --success: 142 76% 46%;
+    --success-foreground: 210 40% 98%;
+    --warning: 38 92% 60%;
+    --warning-foreground: 240 10% 8%;
+    --info: 191 91% 50%;
+    --info-foreground: 210 40% 98%;
+    --purple: 262 80% 60%;
+    --purple-foreground: 210 40% 98%;
+    --pink: 320 70% 70%;
+    --pink-foreground: 240 10% 8%;
+    --cyan: 191 91% 50%;
+    --cyan-foreground: 240 10% 8%;
+
+    /* Dark gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(191 91% 50%), hsl(262 80% 60%));
+    --gradient-purple: linear-gradient(135deg, hsl(262 80% 60%), hsl(320 70% 70%));
+    --gradient-card: linear-gradient(145deg, hsl(240 8% 12%), hsl(240 6% 14%));
+    --gradient-background: linear-gradient(135deg, hsl(240 10% 8%), hsl(262 40% 12%));
+
+    /* Dark shadows */
+    --shadow-card: 0 8px 32px hsl(240 30% 4% / 0.5);
+    --shadow-primary: 0 12px 40px hsl(191 91% 50% / 0.3);
+    --shadow-glow: 0 0 24px hsl(191 91% 50% / 0.2);
+
+    /* Sidebar colors for dark theme */
+    --sidebar-background: 240 8% 10%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 191 91% 50%;
+    --sidebar-primary-foreground: 240 10% 8%;
+    --sidebar-accent: 240 6% 15%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 240 6% 18%;
+    --sidebar-ring: 191 91% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
